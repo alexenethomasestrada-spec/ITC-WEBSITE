@@ -1,75 +1,61 @@
-
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>About Me</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About me |</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-
 <header>
-    <h2 class="logo">MyPortfolio</h2>
-
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="about.html" class="active">About Me</a>
-        <a href="cv.html">My CV</a>
-    </nav>
+  <a class="logo" href="index.html">&#10022; Your Name</a>
+  <nav aria-label="Main menu"><ul>
+    <li><a href="index.html" >Home</a></li>
+    <li><a href="about.html" aria-current="page">About me</a></li>
+    <li><a href="cv.html" >My CV</a></li>
+  </ul></nav>
 </header>
-
-<section class="about">
-    <h1>About <span>Me</span></h1>
-
-    <div class="about-content">
-       <img src="images/myphoto.jpg" alt="My Photo">
-        <div class="about-text">
-            <h2>Who Am I?</h2>
-
-            <p>
-                Hi! My name is Alexene, you can call me Xene in short. I am a first-year
-                Bachelor of Science in Information Technology
-                student. I am someone who enjoys learning
-                new things and discovering different skills.
-            </p>
-
-            <p>
-                I am interested in computers, technology,
-                and how websites and applications are created.
-                Although I am still learning, I always try
-                my best to improve my knowledge and abilities.
-            </p>
-
-            <p>
-                I believe that learning takes time, and every
-                mistake is an opportunity to become better.
-                My goal is to become more confident,
-                knowledgeable, and skilled in the field
-                of Information Technology.
-            </p>
-        </div>
-    </div>
-
-    <div class="info-cards">
-        <div class="info-box">
-            <h3>My Interests</h3>
-            <p>Technology, Computers, Gaming, Music, Cooking</p>
-        </div>
-
-        <div class="info-box">
-            <h3>My Strengths</h3>
-            <p>Willingness to Learn</p>
-        </div>
-
-        <div class="info-box">
-            <h3>My Goal</h3>
-            <p>To become a successful IT professional and to help my parents in the future.</p>
-        </div>
-    </div>
+<main>
+<section class="hero">
+  <div>
+    <span class="eyebrow">Player card</span>
+    <h1><span class="gold">About Me</span></h1>
+    <p>I am a first-year Information Technology student who enjoys exploring computers, learning new things, and improving my skills. I may still be a beginner in some areas, but I am always willing to learn and challenge myself. In the future, I want to become a successful IT professional who can use technology to create useful solutions and make a positive difference.</p>
+    <a class="btn" href="cv.html">See my deck list</a>
+  </div>
+  <div class="hanger sm">
+  <span class="pin"></span>
+  <div class="swing">
+    <span class="rope l"></span><span class="rope r"></span>
+    <div class="glow"></div>
+    <figure class="ygo">
+      <div class="top"><span>Alexene Estrada</span><span class="attr">&#10022;</span></div>
+      <div class="lvl">Level 1 &#9733;</div>
+      <div class="art"><img src="images/myphoto.jpg" alt="Photo of Your Name"></div>
+      <div class="type">[ Duelist / IT Student ]</div>
+      <div class="desc">Curious, creative and friendly. Gains power every time she learns something new.</div>
+      <div class="atk">ATK/ 2500 &nbsp; DEF/ 2000</div>
+    </figure>
+  </div>
+</div>
 </section>
-
-<footer>
-   
-</footer>
-
-</body>
-</html>
+<section class="panel">
+  <h2>Duelist profile</h2>
+  <dl>
+    <dt>Name</dt><dd>Alexene Thomas G. Estrada</dd>
+    <dt>Age</dt><dd>18 years old</dd>
+    <dt>Course</dt><dd>BS Information Technology</dd>
+    <dt>Level</dt><dd>1st year</dd>
+    <dt>Location</dt><dd>Quezon City, Philippines</dd>
+    <dt>Languages</dt><dd>Filipino, English</dd>
+    <dt>Email</dt><dd>estradaalexene@gmail.com</dd>
+  </dl>
+</section>
+<div class="three">
+  <section class="panel"><h2>Strengths</h2><ul class="tags"><li>Curious</li><li>Adaptability</li><li>Communication</li><li>Friendly</li></ul></section>
+  <section class="panel"><h2>Hobbies</h2><ul><li>Cooking</li><li>Card games</li><li>Music</li><li>Anime and movies</li></ul></section>
+  <section class="panel"><h2>My goal</h2><p>To become a skilled developer and build apps that help people.</p></section>
+</div>
+</main>
+<footer></footer>
+</body></html>
