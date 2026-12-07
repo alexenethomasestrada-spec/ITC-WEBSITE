@@ -1,94 +1,44 @@
-
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My Curriculum Vitae</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My CV | Your Name</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-
 <header>
-    <h2 class="logo">MyPortfolio.</h2>
-
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="about.html">About Me</a>
-        <a href="cv.html" class="active">My CV</a>
-    </nav>
+  <a class="logo" href="index.html">&#10022; Your Name</a>
+  <nav aria-label="Main menu"><ul>
+    <li><a href="index.html" >Home</a></li>
+    <li><a href="about.html" >About me</a></li>
+    <li><a href="cv.html" aria-current="page">My CV</a></li>
+  </ul></nav>
 </header>
-
-<section class="cv">
-
-    <h1>Curriculum <span>Vitae</span></h1>
-
-    <div class="cv-container">
-
-        <div class="cv-left">
-          <img src="images/myphoto.jpg" alt="My Profile">
-            <h2>Alexene Thomas G. Estrada</h2>
-            <p>Information Technology Student</p>
-
-            <hr>
-
-            <h3>Contact Information</h3>
-            <p>Email:estradaalexene@gmail.com</p>
-            <p>Address: 588, Congressional Ave, Ext, Brgy. Pasong Tamo, Quezon City, Philippines</p>
-
-            <h3>Personal Skills</h3>
-            <ul>
-                <li>Communication</li>
-                <li>Cooking</li>
-                <li>Teamwork</li>
-                <li>Basic Computer Skills</li>
-            </ul>
-        </div>
-
-        <div class="cv-right">
-
-            <h2>Career Objective</h2>
-            <p>
-                To develop my knowledge and skills in
-                Information Technology and gain experience
-                in the field of computers and technology.
-                I am willing to learn and improve myself
-                through different opportunities.
-            </p>
-
-            <hr>
-
-            <h2>Educational Background</h2>
-
-            <h3>College</h3>
-            <p>Bachelor of Science in Information Technology</p>
-            <p>New Era University</p>
-            <p>Currently Studying</p>
-
-            <h3>Senior High School</h3>
-            <p>Information and Communications Technology (ICT)</p>
-            <p>Graduated</p>
-
-            <hr>
-
-            <h2>Technical Skills</h2>
-            <ul>
-                <li>Basic HTML and CSS</li>
-                <li>Basic Java Programming</li>
-                <li>Basic Computer Troubleshooting</li>
-            </ul>
-
-            <hr>
-
-            <h2>Interests</h2>
-            <p>Web Development, Computer Technology,
-            Programming, Cooking and Digital Creativity.</p>
-
-        </div>
-    </div>
+<main>
+<section class="panel cv-top">
+  <img class="cv-photo" src="images/myphoto.jpg" alt="Photo of Your Name">
+  <div>
+    <span style="color:var(--cyan);font-weight:700;letter-spacing:.2em;text-transform:uppercase;font-size:.85rem">Deck list</span>
+    <h1 style="font-size:clamp(2.2rem,6vw,3.6rem);margin:.4rem 0 .6rem"><span class="gold">Curriculum Vitae</span></h1>
+    <p><strong>Alexene Thomas G. Estrada</strong> &#8226; Quezon City, Philippines &#8226; 09995 180 9897&#8226; estradaalexene@gmail.com</p>
+  </div>
 </section>
-
-<footer>
-    <p>© 2026 My Personal Portfolio</p>
-</footer>
-
-</body>
-</html>
+</section>
+<section class="panel"><h2>Objective</h2>
+  <p>1st year IT student seeking opportunities to apply the knowledge i am currently acquiring, learn from professionals and contribute to a team and to have a stable job to help my parents in the future.</p></section>
+<div class="two">
+  <section class="panel"><h2>Education</h2>
+    <div class="item"><h3>Bachelor of Science in Information Technology</h3><span class="when">2026 to present</span><p>New Era University, Quezon City</p></div>
+    <div class="item"><h3>INFORMATION COMMUNICATION TECHNOLOGY (ICT)</h3><span class="when">2024 to 2026</span><p>New Era High School, Quezon City</p></div>
+  </section>
+  <section class="panel"><h2>Projects</h2>
+    <div class="item"><h3>1st Team Website Creation in MMW</h3><span class="when">2026</span><p>A Supply Checker Website.</p></div>
+  </section>
+</div>
+<div class="two">
+  <section class="panel"><h2>Skills</h2><ul class="tags"><li>Basic HTML</li><li> Basic CSS</li><li>Java basics</li><li>Cooking</li><li>Teamwork</li></ul></section>
+</div>
+</main>
+<footer></footer>
+</body></html>
