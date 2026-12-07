@@ -1,9 +1,3 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>My CV | Your Name</title>/* Duel theme: midnight arena, gold frames, hanging trading card */
 :root{
   --void:#0b0820; --violet:#2a1a66; --purple:#4b2a9a; --gold:#f2c84b; --deep-gold:#b98d2c;
   --cyan:#38e1ff; --parch:#f0e2b0; --ink:#1a1204; --text:#ece8ff;
@@ -18,7 +12,7 @@ a{color:inherit}
 h1,h2{font-family:var(--title);line-height:1.1;letter-spacing:.03em}
 .gold{background:linear-gradient(180deg,#fff0a8,var(--gold) 50%,var(--deep-gold));-webkit-background-clip:text;background-clip:text;color:transparent}
 
-/* Header + menu */
+
 header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem;padding:1.2rem 5vw;border-bottom:2px solid var(--deep-gold);background:rgba(11,8,32,.75)}
 .logo{font-family:var(--title);font-size:1.4rem;font-weight:700;text-decoration:none;color:var(--gold);letter-spacing:.06em}
 nav ul{list-style:none;display:flex;flex-wrap:wrap;gap:.7rem}
@@ -29,7 +23,7 @@ nav a[aria-current="page"]{border-color:var(--gold);color:var(--ink);background:
 main{max-width:1000px;margin:0 auto;padding:2.5rem 5vw 3.5rem;display:grid;gap:2.2rem}
 footer{text-align:center;padding:1.3rem;font-size:.85rem;letter-spacing:.08em;border-top:2px solid var(--deep-gold);color:#b9b0e8}
 
-/* Panels */
+
 .panel{background:linear-gradient(160deg,rgba(75,42,154,.55),rgba(11,8,32,.85));border:2px solid var(--deep-gold);border-radius:12px;padding:1.6rem;box-shadow:0 0 0 4px rgba(0,0,0,.35),0 12px 28px rgba(0,0,0,.45)}
 .panel h2{font-size:1.4rem;margin-bottom:.8rem;color:var(--gold)}
 .btn{display:inline-block;background:linear-gradient(160deg,#fff0a8,var(--gold) 60%,var(--deep-gold));color:var(--ink);font-weight:800;text-transform:uppercase;letter-spacing:.08em;text-decoration:none;padding:.8rem 1.8rem;border-radius:8px;box-shadow:0 0 18px rgba(242,200,75,.45);transition:transform .15s}
@@ -42,13 +36,13 @@ footer{text-align:center;padding:1.3rem;font-size:.85rem;letter-spacing:.08em;bo
 a.panel{display:block;text-decoration:none}
 a.panel:hover{box-shadow:0 0 0 4px rgba(0,0,0,.35),0 0 22px var(--cyan)}
 
-/* Hero */
+
 .hero{display:grid;grid-template-columns:1.2fr 1fr;gap:2rem;align-items:center}
 .hero .eyebrow{color:var(--cyan);font-weight:700;letter-spacing:.2em;text-transform:uppercase;font-size:.85rem}
 .hero h1{font-size:clamp(2.4rem,7vw,4.4rem);margin:.6rem 0 1rem}
 .hero p{max-width:30rem;margin-bottom:1.6rem;color:#d9d3ff}
 
-/* Hanging trading card */
+
 .hanger{position:relative;width:300px;max-width:100%;margin:0 auto;padding-top:12px}
 .hanger.sm{width:240px}
 .pin{position:absolute;top:0;left:50%;width:20px;height:20px;margin-left:-10px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff0a8,var(--deep-gold));box-shadow:0 2px 6px #000;z-index:3}
@@ -73,7 +67,8 @@ a.panel:hover{box-shadow:0 0 0 4px rgba(0,0,0,.35),0 0 22px var(--cyan)}
 .atk{text-align:right;font-weight:700;font-size:.78rem;margin-top:4px}
 .sm .ygo .top{font-size:.9rem}.sm .desc{font-size:.64rem}
 
-/* Details */
+
+
 dl{display:grid;grid-template-columns:auto 1fr;gap:.4rem 1.2rem}
 dt{font-weight:700;color:var(--cyan)}
 .item{border-left:4px solid var(--gold);padding:.2rem 0 .2rem 1rem;margin-bottom:.9rem}
@@ -84,42 +79,3 @@ dt{font-weight:700;color:var(--cyan)}
 @media (max-width:760px){.hero,.two,.three{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){.swing,.glow,.art::after{animation:none}}
 @media print{header,footer{display:none}body{background:#fff;color:#000}.panel{box-shadow:none}}
-
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-<header>
-  <a class="logo" href="index.html">&#10022; Your Name</a>
-  <nav aria-label="Main menu"><ul>
-    <li><a href="index.html" >Home</a></li>
-    <li><a href="about.html" >About me</a></li>
-    <li><a href="cv.html" aria-current="page">My CV</a></li>
-  </ul></nav>
-</header>
-<main>
-<section class="panel cv-top">
-  <img class="cv-photo" src="images/myphoto.jpg" alt="Photo of Your Name">
-  <div>
-    <span style="color:var(--cyan);font-weight:700;letter-spacing:.2em;text-transform:uppercase;font-size:.85rem">Deck list</span>
-    <h1 style="font-size:clamp(2.2rem,6vw,3.6rem);margin:.4rem 0 .6rem"><span class="gold">Curriculum Vitae</span></h1>
-    <p><strong>Alexene Thomas G. Estrada</strong> &#8226; Quezon City, Philippines &#8226; 09995 180 9897&#8226; estradaalexene@gmail.com</p>
-  </div>
-</section>
-</section>
-<section class="panel"><h2>Objective</h2>
-  <p>1st year IT student seeking opportunities to apply the knowledge i am currently acquiring, learn from professionals and contribute to a team and to have a stable job to help my parents in the future.</p></section>
-<div class="two">
-  <section class="panel"><h2>Education</h2>
-    <div class="item"><h3>Bachelor of Science in Information Technology</h3><span class="when">2026 to present</span><p>New Era University, Quezon City</p></div>
-    <div class="item"><h3>INFORMATION COMMUNICATION TECHNOLOGY (ICT)</h3><span class="when">2024 to 2026</span><p>New Era High School, Quezon City</p></div>
-  </section>
-  <section class="panel"><h2>Projects</h2>
-    <div class="item"><h3>1st Team Website Creation in MMW</h3><span class="when">2026</span><p>A Supply Checker Website.</p></div>
-  </section>
-</div>
-<div class="two">
-  <section class="panel"><h2>Skills</h2><ul class="tags"><li>Basic HTML</li><li> Basic CSS</li><li>Java basics</li><li>Cooking</li><li>Teamwork</li></ul></section>
-</div>
-</main>
-<footer></footer>
-</body></html>
